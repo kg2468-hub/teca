@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.14",
-  "body": "Agora são 20 bichos e 90 espécies! Chegaram lagartixa, joaninha, caranguejo, beija-flor, escorpião, vaga-lume, caracol, formigas, peixe betta, abelha, libélula, louva-a-deus, centopeia, tartaruga e água-viva. A tela inicial ganhou uma mata no cabeçalho, e você desliza para soltar e prender o seu bicho. Também há modo escuro: ele segue o celular, e você pode mudar em Ajustes.",
+  "tag_name": "v0.15",
+  "body": "Agora são 34 bichos e 146 espécies! Chegaram gatinho, cachorrinho, hamster, tucano, arara, mico-leão, preguiça, tatu-bola, polvo, cavalo-marinho, baiacu, dragãozinho, dinossauro e fantasminha. Encontre qualquer um com a busca, por nome, cor ou jeito. As formigas se espalham pela tela, conversam quando se encontram, e você escolhe quantas quer. Cada bicho come o que combina com ele, e o camaleão muda de cor. Em Ajustes, veja se cada acesso está funcionando.",
   "assets": [
     {
-      "name": "teca-0.14.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.14.apk",
+      "name": "teca-0.15.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.15.apk",
       "mirrors": [
-        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.14.apk?ref=main"
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.15.apk?ref=main"
       ],
-      "digest": "sha256:2981bb1940a14f27b0a43dc77edb0a3483e067b8e589c1e64e584b4b07c79047"
+      "digest": "sha256:f22d1b8345eb78df74065b817425880294d2aad416523f47aeacfe79bd8727a0"
     }
   ]
 }
