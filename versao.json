@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.12.1",
-  "body": "Atualizações mais seguras, e o aplicativo abre de novo sozinho depois de atualizar.",
+  "tag_name": "v0.12.2",
+  "body": "A Teca avisa mais rápido quando sai uma versão nova: procura toda vez que você abre o aplicativo.",
   "assets": [
     {
-      "name": "teca-0.12.1.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.12.1.apk",
+      "name": "teca-0.12.2.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.12.2.apk",
       "mirrors": [
-        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.12.1.apk?ref=main"
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.12.2.apk?ref=main"
       ],
-      "digest": "sha256:a112535284d14a848a8ac1004d6af633f19611d4267cff01c50250df8133a433"
+      "digest": "sha256:6849fb4cc9633dd6b41e231371ba79fdf36db5e74d6d6c914932e9ea93f449d1"
     }
   ]
 }
