@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.12",
-  "body": "Atualizações mais seguras: a Teca procura em dois endereços, confere o arquivo antes de avisar e só pede para atualizar quando está tudo pronto no seu celular.",
+  "tag_name": "v0.12.1",
+  "body": "Atualizações mais seguras, e o aplicativo abre de novo sozinho depois de atualizar.",
   "assets": [
     {
-      "name": "teca-0.12.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.12.apk",
+      "name": "teca-0.12.1.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.12.1.apk",
       "mirrors": [
-        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.12.apk?ref=main"
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.12.1.apk?ref=main"
       ],
-      "digest": "sha256:034c121ee2be73c482058444b466375e3cfd7fbc5a1ff3feea346df48cbd88d6"
+      "digest": "sha256:a112535284d14a848a8ac1004d6af633f19611d4267cff01c50250df8133a433"
     }
   ]
 }
