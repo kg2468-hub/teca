@@ -1,11 +1,11 @@
 {
-  "tag_name": "v0.11.2",
-  "body": "Novo caminho para receber as próximas atualizações. Nada muda no jeito da Teca.",
+  "tag_name": "v0.11.3",
+  "body": "Novo caminho para receber as próximas atualizações. Se a procura falhar, o aplicativo agora mostra o motivo.",
   "assets": [
     {
-      "name": "teca-0.11.2.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.11.2.apk",
-      "digest": "sha256:8e8fe07ca030109c51603ba2a4ca0c5551a0808dcd8121b830c59c4ae82a51bc"
+      "name": "teca-0.11.3.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.11.3.apk",
+      "digest": "sha256:2245851351112b1feb62aaa6a2bc5f6cb5d37fa0633e2e4810924188b0adb216"
     }
   ]
 }
