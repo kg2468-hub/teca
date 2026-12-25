@@ -1,11 +1,14 @@
 {
-  "tag_name": "v0.11.3",
-  "body": "Novo caminho para receber as próximas atualizações. Se a procura falhar, o aplicativo agora mostra o motivo.",
+  "tag_name": "v0.12",
+  "body": "Atualizações mais seguras: a Teca procura em dois endereços, confere o arquivo antes de avisar e só pede para atualizar quando está tudo pronto no seu celular.",
   "assets": [
     {
-      "name": "teca-0.11.3.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.11.3.apk",
-      "digest": "sha256:2245851351112b1feb62aaa6a2bc5f6cb5d37fa0633e2e4810924188b0adb216"
+      "name": "teca-0.12.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.12.apk",
+      "mirrors": [
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.12.apk?ref=main"
+      ],
+      "digest": "sha256:034c121ee2be73c482058444b466375e3cfd7fbc5a1ff3feea346df48cbd88d6"
     }
   ]
 }
