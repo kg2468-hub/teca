@@ -1,6 +1,6 @@
 {
   "tag_name": "v0.14",
-  "body": "Chegaram quatro bichos: lagartixa, joaninha, caranguejo e beija-flor. A tela inicial ganhou uma mata no cabeçalho, e agora você desliza para soltar e prender o seu bicho. Também há modo escuro: ele segue o celular, e você pode mudar em Ajustes.",
+  "body": "Agora são 20 bichos e 90 espécies! Chegaram lagartixa, joaninha, caranguejo, beija-flor, escorpião, vaga-lume, caracol, formigas, peixe betta, abelha, libélula, louva-a-deus, centopeia, tartaruga e água-viva. A tela inicial ganhou uma mata no cabeçalho, e você desliza para soltar e prender o seu bicho. Também há modo escuro: ele segue o celular, e você pode mudar em Ajustes.",
   "assets": [
     {
       "name": "teca-0.14.apk",
@@ -8,7 +8,7 @@
       "mirrors": [
         "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.14.apk?ref=main"
       ],
-      "digest": "sha256:3b8dd207f786bc66374db71ec63bf8b6e1b46255651a28ce70e16f2cbb60ec6f"
+      "digest": "sha256:2981bb1940a14f27b0a43dc77edb0a3483e067b8e589c1e64e584b4b07c79047"
     }
   ]
 }
