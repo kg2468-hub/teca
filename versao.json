@@ -1,0 +1,11 @@
+{
+  "tag_name": "v0.11.2",
+  "body": "Novo caminho para receber as próximas atualizações. Nada muda no jeito da Teca.",
+  "assets": [
+    {
+      "name": "teca-0.11.2.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.11.2.apk",
+      "digest": "sha256:8e8fe07ca030109c51603ba2a4ca0c5551a0808dcd8121b830c59c4ae82a51bc"
+    }
+  ]
+}
