@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.13.1",
-  "body": "Sapos mais parecidos com os de verdade: coxas fortes, com grossura e pernas próprias de cada espécie.",
+  "tag_name": "v0.14",
+  "body": "Chegaram quatro bichos: lagartixa, joaninha, caranguejo e beija-flor. A tela inicial ganhou uma mata no cabeçalho, e agora você desliza para soltar e prender o seu bicho. Também há modo escuro: ele segue o celular, e você pode mudar em Ajustes.",
   "assets": [
     {
-      "name": "teca-0.13.1.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.13.1.apk",
+      "name": "teca-0.14.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.14.apk",
       "mirrors": [
-        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.13.1.apk?ref=main"
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.14.apk?ref=main"
       ],
-      "digest": "sha256:acebff49cf48707d2b25b5cb46a2ce26c4aaf974ba9ed0d51bd20ae2f1297150"
+      "digest": "sha256:3b8dd207f786bc66374db71ec63bf8b6e1b46255651a28ce70e16f2cbb60ec6f"
     }
   ]
 }
