@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.15",
-  "body": "Agora são 34 bichos e 146 espécies! Chegaram gatinho, cachorrinho, hamster, tucano, arara, mico-leão, preguiça, tatu-bola, polvo, cavalo-marinho, baiacu, dragãozinho, dinossauro e fantasminha. Encontre qualquer um com a busca, por nome, cor ou jeito. As formigas se espalham pela tela, conversam quando se encontram, e você escolhe quantas quer. Cada bicho come o que combina com ele, e o camaleão muda de cor. Em Ajustes, veja se cada acesso está funcionando.",
+  "tag_name": "v0.16",
+  "body": "O bicho não some mais: se o celular encerrar o aplicativo, ele volta sozinho. As formigas agora fazem coisas em bando: marcham em linha reta, saem da tela e voltam, carregam açúcar e desfilam. Cada bicho reage do seu jeito ao carregador. Formigas e centopeia bem mais leves. Em Ajustes, há um item novo para o celular não encerrar o bicho ao poupar bateria.",
   "assets": [
     {
-      "name": "teca-0.15.apk",
-      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.15.apk",
+      "name": "teca-0.16.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/kg2468-hub/teca/main/apk/teca-0.16.apk",
       "mirrors": [
-        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.15.apk?ref=main"
+        "https://api.github.com/repos/kg2468-hub/teca/contents/apk/teca-0.16.apk?ref=main"
       ],
-      "digest": "sha256:f22d1b8345eb78df74065b817425880294d2aad416523f47aeacfe79bd8727a0"
+      "digest": "sha256:089723d5009af1a5312463d25b14466ea71de40b656b722d459367856a06eb36"
     }
   ]
 }
